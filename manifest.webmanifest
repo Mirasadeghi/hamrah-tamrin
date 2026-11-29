@@ -1,27 +1,14 @@
 {
-  "name": "همراه تمرین | پشت، Core، گردن و سایزها",
-  "short_name": "همراه تمرین",
-  "description": "دفترچه تمرین فارسی با ثبت سایز و علائم و واحدهای اختصاصی برای هر حرکت",
-  "id": "./index.html",
-  "start_url": "./index.html",
-  "scope": "./",
-  "display": "standalone",
-  "background_color": "#f6f6f2",
-  "theme_color": "#1c463c",
-  "lang": "fa",
-  "dir": "rtl",
-  "icons": [
-    {
-      "src": "icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any maskable"
-    },
-    {
-      "src": "icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any maskable"
-    }
-  ]
+ "name":"همراه تمرین | برنامه ماه دوم، پشت و گردن و Core",
+ "short_name":"همراه تمرین",
+ "description":"اپ شخصی ثبت تمرین مرحله‌ای، علائم عصبی، سایز و فعالیت هوازی",
+ "id":"./index.html",
+ "start_url":"./index.html",
+ "scope":"./",
+ "display":"standalone",
+ "background_color":"#f6f6f2",
+ "theme_color":"#1c463c",
+ "lang":"fa",
+ "dir":"rtl",
+ "icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]
 }
